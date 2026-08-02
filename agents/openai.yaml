@@ -1,0 +1,4 @@
+interface:
+  display_name: "军事写实小说"
+  short_description: "创作历史真实、军工细节扎实且亲民耐读的军事写实小说"
+  default_prompt: "使用军事写实小说 skill，创作或修改这段小说：保留历史逻辑、军工技术与人物成长，语言亲民但不过度口语化。"
