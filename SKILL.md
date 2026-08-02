@@ -2,6 +2,7 @@
 name: military-realistic-fiction
 description: Generate or revise historically grounded military, war, industrial, and time-travel fiction in a user-selected language, country or region, and period. Use when the work needs historically accurate causality, anti-historical-revisionism, local customs and speech, credible engineering and logistics, accessible but literary prose, human emotion, readable pacing, or careful adaptation of an existing manuscript.
 ---
+
 # Military Realistic Fiction
 
 Create or revise military-realistic fiction for general readers without sacrificing historical, cultural, emotional, or technical substance.
