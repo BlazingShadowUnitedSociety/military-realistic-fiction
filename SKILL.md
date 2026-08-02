@@ -1,4 +1,3 @@
----
 name: military-realistic-fiction
 description: Generate or revise historically grounded military, war, industrial, and time-travel fiction in a user-selected language, country or region, and period. Use when the work needs historically accurate causality, anti-historical-revisionism, local customs and speech, credible engineering and logistics, accessible but literary prose, human emotion, readable pacing, or careful adaptation of an existing manuscript.
 ---
@@ -19,6 +18,7 @@ Story year or time span: [required]
 Setting type: [historical / alternate history / time travel / fantasy]
 Task type: [generate from scratch / improve existing work]
 Main subject: [war, military industry, logistics, workshop, soldiers, civilians, resistance, etc.]
+Culture and language focus: [customs, festivals, food, titles, idioms, proverbs, dialect, religion, taboos, etc.; optional]
 Desired length and format: [optional]
 ```
 
@@ -36,8 +36,9 @@ Examples:
 Before generating substantial new scenes, research the selected place and period using reliable sources where available. Check:
 
 - political and military situation, timeline, institutions, and power relations;
-- local daily life: food, housing, work, transport, money, religion or seasonal customs, family, neighborhood, and class relations;
-- period-appropriate forms of address, speech register, occupations, technology, communications, and slang;
+- local daily life: food, clothing, housing, work, transport, money, family, neighborhood, and class relations;
+- local customs: festivals, marriage and funeral practices, religious or household rituals, work etiquette, market behavior, debt and favors, taboos, and seasonal routines;
+- period- and region-appropriate forms of address, speech register, idioms, proverbs, slang, dialect features, occupations, technology, communications, and media;
 - military and industrial capacity: materials, machine tools, labor training, procurement, transport, inspection, maintenance, and production limits.
 
 Use research to shape action and choices, not to dump facts into paragraphs. Do not invent precise customs, dialect, quotations, prices, weapon models, or historical claims when reliable support is unavailable; use cautious wording or mark the detail as fictionalized.
@@ -63,6 +64,8 @@ Use research to shape action and choices, not to dump facts into paragraphs. Do 
 - Use people who help, bargain, evade, resent, exploit, or keep their distance. Do not make every local character good, loyal, or emotionally available.
 - Show reciprocal empathy through small acts rather than speeches: a bowl of food, a repaired stove ring, an unpaid favor recorded in a ledger, a warning at the door, a refusal to extend credit, or an apprentice doing unglamorous work.
 - Let local customs influence decisions and relationships, but avoid stereotypes and long cultural explanations. One accurate detail in action is better than a paragraph of labels.
+- Treat a custom as part of social pressure, not decoration: show who is expected to follow it, who benefits from it, who resists it, and what happens when it is broken.
+- For multilingual or cross-regional settings, track who understands which language, accent, title, idiom, or joke. Make translation and misunderstanding affect trust, access, timing, or danger.
 
 ## 6. Language, Dialogue, and Network Terms
 
@@ -93,8 +96,8 @@ Use research to shape action and choices, not to dump facts into paragraphs. Do 
 
 ## 9. Revision Workflow
 
-1. Extract the existing timeline, characters, promises, technical claims, local references, chapter endpoints, and intended audience.
-2. Flag contradictions, anachronisms, implausible money or production rates, mismatched local speech, repeated imagery, over-ornate prose, excessive slang, unexplained jargon, and scenes with no consequence.
+1. Extract the existing timeline, characters, promises, technical claims, local references, chapter endpoints, intended audience, and cultural assumptions.
+2. Flag contradictions, anachronisms, implausible money or production rates, mismatched customs, wrong forms of address, culturally misplaced idioms or dialect, accidental modern Internet language, repeated imagery, over-ornate prose, excessive slang, unexplained jargon, and scenes with no consequence.
 3. Preserve the main plot unless the user asks for a full rewrite. Revise surgically: clarify, condense, relocate a memory reminder, research and replace a false local detail, adjust dialogue register, or add a short consequential scene.
 4. For expansions, prefer grounded additions in commerce, workshop management, procurement, apprenticeship, neighborhood relationships, transport, rationing, inspection, and moral pressure.
 5. Re-read the revised work against every requirement in this skill. Do not omit a required constraint merely to make the prose faster.
